@@ -75,3 +75,4 @@ SELECT TOP (20) * FROM gold.report_products ORDER BY total_sales DESC;
 ## Author
 
 [Rudra Bagora](https://github.com/rudrabagora2503-stack)
+**BS in Data science and AI, IIT Jodhpur**
